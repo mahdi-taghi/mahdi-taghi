@@ -1,26 +1,45 @@
 <h1 align="center">👋 Hi there, I'm Mahdi Taghi!</h1>
 
-<h3 align="center">🚀 AI Engineer · 🧠 Data Scientist · 💡 Full-Stack Developer</h3>
+<h3 align="center">🚀 AI Automation Engineer · 💡 Full-Stack AI Developer</h3>
 
 <p align="center">
   <a href="https://mahditaghi.ir">🌐 Website</a> ·
-  <a href="mailto:Mahdi.taghi6310@gmail.com">✉️ Email</a> ·
-  <a href="https://www.linkedin.com/in/mahdi-taghi">💼 LinkedIn</a> ·
-  <a href="https://github.com/Mahdi-Taghi">🐙 GitHub</a>
+  <a href="https://mahditaghi.ir/resume.pdf?v=20261214">📄 Résumé</a> ·
+  <a href="mailto:info@mahditaghi.ir">✉️ Email</a> ·
+  <a href="https://www.linkedin.com/in/mahdi-taghi-568a0b181/">💼 LinkedIn</a>
 </p>
 
 <p align="center">
-  I'm a passionate AI Engineer and Full-Stack Developer blending academic research with enterprise-grade product development. I love turning complex data into practical, scalable, and secure AI solutions! ✨
+  I build AI agents, search tools and web apps with Python, Django and Next.js. My focus is workflow automation for sales, support and operations teams, including remote teams.
 </p>
 
 ---
 
 ### 👨‍💻 About Me
-- 🏢 Currently working as an **AI Engineer & Full-Stack Developer** at *ARI Consulting Group*, focusing on secure AI-driven data products, MLOps, and private infrastructure deployments.
-- 🧠 Delivered **30+ AI/ML projects** as a freelancer, ranging from Computer Vision to NLP and Predictive Modeling.
-- 🎓 Computer Engineering student with a background in teaching Python and algorithms.
-- 🧩 I specialize in building **LLM-powered assistants**, **Hybrid RAG systems**, **Local LLMs (Ollama)**, and **automated ETL pipelines**.
-- 🌱 Always exploring the intersection of AI and real-world utility, prioritizing reliability, scalability, and data privacy.
+
+- 📱 At **Khatib Group** (Jun–Dec 2026), I built a SIM card ERP and integrated Persian call transcription into the [sales CRM](https://mahditaghi.ir/projects/hamgoftogoo-crm).
+- 🏢 At **ARI Consulting Group** (May 2025–Apr 2026), I built a search assistant for **4,300+ trade reports** and automated data collection from **30+ sources**.
+- 🧠 Since September 2023, I've delivered **30+ freelance projects** in AI and software development.
+- 🎓 I study Computer Engineering at Islamic Azad University and previously taught Python and algorithms.
+
+---
+
+### 🌟 Featured Projects
+
+- 📰 [**NewsAutomation AI**](https://mahditaghi.ir/projects/ai-news-aggregator-publisher) — Collects news from RSS feeds, filters out duplicates and prepares WordPress drafts for editorial review.
+- 🤖 [**Persian Support RAG**](https://github.com/mahdi-taghi/persian-support-rag) — A Next.js and Django support assistant that combines ChromaDB with BM25 search and flags conversations for human review.
+- 🏋️ [**PyFit**](https://github.com/mahdi-taghi/pyfit) — A mobile-first workout planner with AI-generated routines and progress tracking. [Try logging a set](https://pyfit.mahditaghi.ir/).
+- 📊 [**Khatib Hamrah ERP**](https://mahditaghi.ir/projects/khatib-hamrah-erp) — I collected listings for **28,017 unique numbers** from six sites. The model estimated asking prices with a median absolute percentage error of **5.02%**.
+- 🖥️ [**Infrastructure Management Agent**](https://mahditaghi.ir/projects/infrastructure-management-agent) — Monitors server health, suggests fixes and checks whether service has returned after an administrator approves recovery.
+- 🛡️ [**Crisis Chatbot**](https://github.com/mahdi-taghi/CrisisChatbot) — A desktop chatbot running Llama 3.2 locally with Ollama.
+- 📹 [**LiveDetect**](https://github.com/mahdi-taghi/LiveDetect) — Real-time object detection with OpenCV and TensorFlow SSD MobileNet.
+- 🔐 [**PyPass**](https://mahditaghi.ir/projects/pypass-password-manager) — A password manager built with Flask and Next.js. The project page includes screenshots.
+
+---
+
+### 🧩 Open Source
+
+I contributed two merged fixes to **Pyrite**. One [made SQLite migration rollbacks atomic](https://github.com/pyrite-wiki/pyrite/pull/2249). The other [improved feedback for blank search queries](https://github.com/pyrite-wiki/pyrite/pull/2194).
 
 ---
 
@@ -58,20 +77,9 @@
 
 ---
 
-### 🌟 Featured Projects
-
-- 🤖 [**Persian Support RAG**](https://github.com/mahdi-taghi/) — Full-stack AI chatbot built with Next.js & Django. Uses a Hybrid RAG engine (ChromaDB + BM25) with prompt guardrails and automated human-handoff.
-- 🏋️ [**PyFit**](https://github.com/mahdi-taghi/) — AI-powered PWA for workout tracking. Features OCR for importing plans from images and generates personalized training programs.
-- 📰 [**NewsFlow (AI Automation)**](https://github.com/mahdi-taghi/) — AI-driven ETL pipeline aggregating RSS feeds, rewriting content via LLMs, and auto-publishing to WordPress.
-- 🛡️ [**Crisis Chatbot**](https://github.com/mahdi-taghi/CrisisChatbot) — Desktop AI assistant for crisis management guidance running entirely on local LLMs (Ollama / Llama 3.2).
-- 📹 [**LiveDetect**](https://github.com/mahdi-taghi/LiveDetect) — Real-time object detection app built with OpenCV and TensorFlow SSD MobileNet.
-- 🔐 [**PyPass**](https://github.com/mahdi-taghi/PyPass) — Secure password manager PWA with generation and local storage capabilities.
-
----
-
 ### 🔬 Publications
 
-- 📄 *Geospatial and machine learning analyses of cardiovascular disease mortality across the continental United States: Identifying associated variables using Shapley values.* **BMC Public Health (2026)**. Co-author.
+- 📄 [*Geospatial and machine learning analyses of cardiovascular disease mortality across the continental United States: Identifying associated variables using Shapley values.*](https://doi.org/10.1186/s12889-026-26571-6) **BMC Public Health (2026)**. Co-author.
 
 ---
 
@@ -89,13 +97,13 @@
 ---
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/mahdi-taghi">
+  <a href="https://www.linkedin.com/in/mahdi-taghi-568a0b181/">
     <img src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
   </a>
-  <a href="mailto:Mahdi.taghi6310@gmail.com">
+  <a href="mailto:info@mahditaghi.ir">
     <img src="https://img.shields.io/badge/-Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <a href="https://py-insight.ir">
-    <img src="https://img.shields.io/badge/-PyInsight-black?style=for-the-badge&logo=google-chrome" alt="Website" />
+  <a href="https://mahditaghi.ir">
+    <img src="https://img.shields.io/badge/-Portfolio-black?style=for-the-badge&logo=google-chrome" alt="Website" />
   </a>
 </p>
