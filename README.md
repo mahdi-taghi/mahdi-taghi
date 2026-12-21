@@ -1,6 +1,6 @@
 <h1 align="center">👋 Hi there, I'm Mahdi Taghi!</h1>
 
-<h3 align="center">🚀 AI Automation Engineer · 💡 Full-Stack AI Developer</h3>
+<h3 align="center">AI Engineer &amp; Full-Stack Developer</h3>
 
 <p align="center">
   <a href="https://mahditaghi.ir">🌐 Website</a> ·
@@ -10,16 +10,16 @@
 </p>
 
 <p align="center">
-  I build AI agents, search tools and web apps with Python, Django and Next.js. My focus is workflow automation for sales, support and operations teams, including remote teams.
+  I build machine learning models, AI agents and web applications. I work across the stack, from preparing data and evaluating models to shipping Django APIs and Next.js interfaces.
 </p>
 
 ---
 
 ### 👨‍💻 About Me
 
-- 📱 For a **SIM card retailer** (Jun–Dec 2026), I built a SIM card ERP and integrated Persian call transcription into [Sales CRM with AI-Powered Call Analysis](https://mahditaghi.ir/projects/sales-crm-ai-call-analysis).
+- 🧠 Since September 2023, I've delivered **30+ freelance projects** in AI and software development. I’m open to remote collaborations.
 - 🏢 At **ARI Consulting Group** (May 2025–Apr 2026), I built a search assistant for **4,300+ trade reports** and automated data collection from **30+ sources**.
-- 🧠 Since September 2023, I've delivered **30+ freelance projects** in AI and software development.
+- 📱 For a **SIM card retailer** (Jun–Dec 2026), I built a SIM card ERP and integrated Persian call transcription into [Sales CRM with AI-Powered Call Analysis](https://mahditaghi.ir/projects/sales-crm-ai-call-analysis).
 - 🎓 I study Computer Engineering at Islamic Azad University and previously taught Python and algorithms.
 
 ---
@@ -39,7 +39,7 @@
 
 ### 🧩 Open Source
 
-[Leantime](https://github.com/Leantime/leantime), [Girru](https://github.com/Dpro-at/Girru), [RocketMQ-Rust](https://github.com/mxsm/rocketmq-rust) and [other open-source projects](https://mahditaghi.ir/#open-source).
+I’ve had **121 pull requests merged across 61 open-source projects**, including [Leantime](https://github.com/Leantime/leantime), [Girru](https://github.com/Dpro-at/Girru) and [RocketMQ-Rust](https://github.com/mxsm/rocketmq-rust). [See all 61 projects](https://mahditaghi.ir/#open-source).
 
 ---
 
