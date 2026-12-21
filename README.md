@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://mahditaghi.ir">🌐 Website</a> ·
-  <a href="https://mahditaghi.ir/resume.pdf?v=20261214">📄 Résumé</a> ·
+  <a href="https://mahditaghi.ir/resume.pdf?v=20261221">📄 Résumé</a> ·
   <a href="mailto:info@mahditaghi.ir">✉️ Email</a> ·
   <a href="https://www.linkedin.com/in/mahdi-taghi-568a0b181/">💼 LinkedIn</a>
 </p>
@@ -17,7 +17,7 @@
 
 ### 👨‍💻 About Me
 
-- 📱 At **Khatib Group** (Jun–Dec 2026), I built a SIM card ERP and integrated Persian call transcription into the [sales CRM](https://mahditaghi.ir/projects/hamgoftogoo-crm).
+- 📱 For a **SIM card retailer** (Jun–Dec 2026), I built a SIM card ERP and integrated Persian call transcription into the [sales CRM](https://mahditaghi.ir/projects/hamgoftogoo-crm).
 - 🏢 At **ARI Consulting Group** (May 2025–Apr 2026), I built a search assistant for **4,300+ trade reports** and automated data collection from **30+ sources**.
 - 🧠 Since September 2023, I've delivered **30+ freelance projects** in AI and software development.
 - 🎓 I study Computer Engineering at Islamic Azad University and previously taught Python and algorithms.
@@ -29,7 +29,7 @@
 - 📰 [**NewsAutomation AI**](https://mahditaghi.ir/projects/ai-news-aggregator-publisher) — Collects news from RSS feeds, filters out duplicates and prepares WordPress drafts for editorial review.
 - 🤖 [**Persian Support RAG**](https://github.com/mahdi-taghi/persian-support-rag) — A Next.js and Django support assistant that combines ChromaDB with BM25 search and flags conversations for human review.
 - 🏋️ [**PyFit**](https://github.com/mahdi-taghi/pyfit) — A mobile-first workout planner with AI-generated routines and progress tracking. [Try logging a set](https://pyfit.mahditaghi.ir/).
-- 📊 [**Khatib Hamrah ERP**](https://mahditaghi.ir/projects/khatib-hamrah-erp) — I collected listings for **28,017 unique numbers** from six sites. The model estimated asking prices with a median absolute percentage error of **5.02%**.
+- 📊 [**SIM Card Sales Platform**](https://mahditaghi.ir/projects/sim-card-sales) — I collected listings for **28,017 unique numbers** from six sites. The model estimated asking prices with a median absolute percentage error of **5.02%**.
 - 🖥️ [**Infrastructure Management Agent**](https://mahditaghi.ir/projects/infrastructure-management-agent) — Monitors server health, suggests fixes and checks whether service has returned after an administrator approves recovery.
 - 🛡️ [**Crisis Chatbot**](https://github.com/mahdi-taghi/CrisisChatbot) — A desktop chatbot running Llama 3.2 locally with Ollama.
 - 📹 [**LiveDetect**](https://github.com/mahdi-taghi/LiveDetect) — Real-time object detection with OpenCV and TensorFlow SSD MobileNet.
@@ -39,7 +39,7 @@
 
 ### 🧩 Open Source
 
-I contributed two merged fixes to **Pyrite**. One [made SQLite migration rollbacks atomic](https://github.com/pyrite-wiki/pyrite/pull/2249). The other [improved feedback for blank search queries](https://github.com/pyrite-wiki/pyrite/pull/2194).
+[Leantime](https://github.com/Leantime/leantime), [Girru](https://github.com/Dpro-at/Girru), [RocketMQ-Rust](https://github.com/mxsm/rocketmq-rust) and [other open-source projects](https://mahditaghi.ir/#open-source).
 
 ---
 
