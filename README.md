@@ -17,7 +17,7 @@
 
 ### 👨‍💻 About Me
 
-- 📱 For a **SIM card retailer** (Jun–Dec 2026), I built a SIM card ERP and integrated Persian call transcription into the [sales CRM](https://mahditaghi.ir/projects/hamgoftogoo-crm).
+- 📱 For a **SIM card retailer** (Jun–Dec 2026), I built a SIM card ERP and integrated Persian call transcription into [Sales CRM with AI-Powered Call Analysis](https://mahditaghi.ir/projects/sales-crm-ai-call-analysis).
 - 🏢 At **ARI Consulting Group** (May 2025–Apr 2026), I built a search assistant for **4,300+ trade reports** and automated data collection from **30+ sources**.
 - 🧠 Since September 2023, I've delivered **30+ freelance projects** in AI and software development.
 - 🎓 I study Computer Engineering at Islamic Azad University and previously taught Python and algorithms.
